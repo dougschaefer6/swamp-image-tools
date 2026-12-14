@@ -1,0 +1,18 @@
+manifestVersion: 1
+name: "@dougschaefer/image-tools"
+version: "2026.12.14.2"
+description: "Image manipulation via ImageMagick and potrace — recolor, resize, format conversion (including AVIF, HEIC and JXL when the delegate is present), vector tracing, SVG rasterization, compositing, and visual-difference compare for regression gates. Uses the ImageMagick 7 magick entrypoint with fallback to the legacy IM6 commands. Requires ImageMagick locally; potrace only for trace."
+license: MIT
+repository: https://github.com/dougschaefer6/swamp-image-tools
+additionalFiles:
+  - README.md
+  - LICENSE.txt
+labels:
+  - image
+  - imagemagick
+  - potrace
+  - svg
+  - vector
+  - graphics
+models:
+  - image_tools/image_tools.ts
