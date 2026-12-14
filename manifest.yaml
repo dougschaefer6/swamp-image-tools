@@ -16,3 +16,7 @@ labels:
   - graphics
 models:
   - image_tools/image_tools.ts
+
+# Resolve models, workflows and skills relative to this manifest (repo-root layout).
+paths:
+  base: manifest
