@@ -51,6 +51,9 @@ writable.
 
 ## Installation
 
+The extension installs from the swamp registry, and a single model instance is all
+it needs, since every method works against paths you pass in at run time.
+
 ```bash
 swamp extension pull @dougschaefer/image-tools
 ```
@@ -72,7 +75,15 @@ stopped after ten minutes.
 
 ## Usage
 
+Each method below takes its arguments through `--input` as JSON and writes its
+result as a tracked data artifact, so a workflow can chain them (generate, then
+recolor, then resize, then compare against a baseline) and reference each step's
+output with CEL.
+
 ### Get Image Info
+
+The `info` method reads an image without changing it, which makes it the natural
+first step when a later step needs to know the source dimensions or format.
 
 ```bash
 swamp model method run img info --input '{"path": "/path/to/image.png"}'
@@ -226,6 +237,9 @@ identical without running `compare`, since ImageMagick would otherwise search
 for one inside the other and can report a crop as a match.
 
 ## Methods
+
+The table below is the quick reference for all eight methods, and the Usage
+section above covers the arguments each one takes.
 
 | Method      | Description                                                                            |
 | ----------- | -------------------------------------------------------------------------------------- |
